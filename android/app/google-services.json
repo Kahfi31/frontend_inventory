@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "125691973437",
+    "project_id": "inventoryapp-7259d",
+    "storage_bucket": "inventoryapp-7259d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125691973437:android:5990fb47d058919c097f54",
+        "android_client_info": {
+          "package_name": "com.example.inventory"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-H4PeE-Q3jo6FB7dZXU_NZiEnCjYZxDM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

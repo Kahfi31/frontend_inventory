@@ -1,0 +1,67 @@
+name: inventory
+description: A Flutter inventory management application.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  http: ^1.2.0
+  shared_preferences: ^2.2.2
+  image_picker: ^1.0.7
+  mobile_scanner: ^3.2.0
+  intl: ^0.19.0
+  printing: ^5.10.0
+  pdf: ^3.10.1
+  fl_chart: ^0.70.0
+  google_sign_in: ^6.0.0
+  firebase_core: ^3.4.0
+  firebase_auth: ^5.3.0
+  path_provider: ^2.1.3
+  share_plus: ^7.2.2
+  flutter_local_notifications: ^17.0.0
+  permission_handler: ^11.3.0
+  file_picker: ^10.3.3
+  open_filex: ^4.4.0
+  android_intent_plus: ^4.0.0
+  fluttertoast: ^8.2.6
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: "^0.14.0"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/garuda-logo.png
+    - assets/images/CD.png
+    - assets/images/DVD_47.png
+    - assets/images/DVD_85.png
+    - assets/images/label_CD.png
+    - assets/images/pocket_CD.jpeg
+    - assets/images/label_amplop.jpg
+    - assets/images/avatar.jpg
+    - assets/images/clip260.jpeg
+    - assets/images/clip280.jpg
+    - assets/images/HVS_A4.png
+    - assets/images/label.jpg
+    - assets/images/tinta_printer.jpg
+    - assets/images/spidol_biru.jpeg
+    - assets/images/spidol_hitam.jpg
+    - assets/images/google_logo.png
+    - assets/images/staples_besar.jpg
+    - assets/images/staples_kecil.jpg
+
+flutter_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/garuda-logo.png" 
